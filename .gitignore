@@ -1,5 +1,6 @@
 # Comments
 
+.gitignore
 Lib/*.side
-Pics/*.*
+/Pics/*.*
 
